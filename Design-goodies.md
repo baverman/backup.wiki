@@ -1,0 +1,1 @@
+https://edwardtufte.github.io/tufte-css/ clean and clear style for blog
